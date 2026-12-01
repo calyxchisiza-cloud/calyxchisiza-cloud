@@ -30,6 +30,6 @@ I build small, tested infrastructure, and software for businesses and Windows.
 | [Callflow](https://github.com/calyxchisiza-cloud/callflow) | Callflow CRM — marketing site and product app |
 | [Stead](https://github.com/calyxchisiza-cloud/stead) | A property desk for units, leases, rent, and maintenance |
 | [Data Factory Tech Hub](https://github.com/calyxchisiza-cloud/data-factory-tech-hub) | Site for a technology partner in Mzuzu |
-| MaNezaMw-CLM | School management system |
-| Convoflow | Conversation workspace |
-| Chikopa Plans | Chikopa Plans website (React) + PHP API |
+| [MaNezaMw-CLM](https://school-gules-five.vercel.app/) | School management system |
+| [Convoflow](https://convoflow-chi.vercel.app/chat) | Conversation workspace |
+| [Chikopa Plans](https://chikopaplans.org/) | Chikopa Plans website (React) + PHP API |

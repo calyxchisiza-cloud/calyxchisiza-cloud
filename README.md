@@ -63,7 +63,6 @@ Small, tested Go building blocks designed to be easy to read, run, and trust.
 | [book-review-engine](https://github.com/calyxchisiza-cloud/book-review-engine) | Automated book submission review with notifications to authors | Python |
 | [face-recogn](https://github.com/calyxchisiza-cloud/face-recogn) | Face registration and access-decision service using ArcFace embeddings | Python |
 | [DPCRIS — Malawi Posts Regulatory](https://github.com/calyxchisiza-cloud/DPCRIS-Malawi-Posts-Regulatory) | Digital Parcel Complaint & Regulatory Information System prototype | TypeScript |
-| [NxtGen Support Quiz](https://github.com/calyxchisiza-cloud/QUIZ) | Practice quiz for technical support assessment — networking, Wi-Fi, VPN, security, customer communication | HTML |
 | [data-factory](https://github.com/calyxchisiza-cloud/data-factory) | Site for Data Factory Tech Hub in Mzuzu | JavaScript |
 
 ## Tech I work with

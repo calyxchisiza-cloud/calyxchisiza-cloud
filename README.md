@@ -23,6 +23,8 @@ Go infrastructure primitives, local-first Windows tools, and practical software 
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [Tcheru](https://github.com/calyxchisiza-cloud/tcheru) | Android app that warns mobile money users in Malawi before a scam takes their money | React Native / Kotlin |
+| [Thumba](https://github.com/calyxchisiza-cloud/thumba) | Android money tracker for Malawi that reads bank and mobile money messages on the phone | React Native / Kotlin |
 | [CALYX](https://github.com/calyxchisiza-cloud/calyx-voice-assistant) | A voice assistant that runs locally on Windows | TypeScript |
 | [Callflow](https://github.com/calyxchisiza-cloud/callflow) | Callflow CRM — marketing site and product app | TypeScript |
 | [Stead](https://github.com/calyxchisiza-cloud/stead) | A property desk for units, leases, rent, and maintenance | Go |

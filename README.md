@@ -2,7 +2,15 @@
 
 I build software for real problems, many of them here in Malawi: keeping mobile money safe, finding a past paper, running a business, or getting music out. I work on all of it, from the screen in your hand to the server behind it.
 
-[Email me](mailto:calyxchisiza@gmail.com) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
+[Email me](mailto:calyxchisiza@gmail.com) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
+
+## Newest: ShopFactorium
+
+<a href="https://shopfactorium.vercel.app"><img src="assets/shopfactorium.jpg" alt="The ShopFactorium website: Your whole shop, in one phone." width="100%"></a>
+
+A shop system for any shop in Malawi, on a phone or a computer. It handles sales, stock, customer credit, expenses and receipts, and it keeps working when the internet doesn't. It is the first of a set of business systems from Data Factory Tech Hub, and it is still being tested.
+
+**[See it and try the sample shop](https://shopfactorium.vercel.app)**
 
 ## Android apps you can install
 

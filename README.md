@@ -2,9 +2,17 @@
 
 I build software for real problems, many of them here in Malawi: keeping mobile money safe, finding a past paper, running a business, or getting music out. I work on all of it, from the screen in your hand to the server behind it.
 
-[Email me](mailto:calyxchisiza@gmail.com) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
+[Email me](mailto:calyxchisiza@gmail.com) · [Wardtally](https://wardtally.vercel.app) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
 
-## Newest: Formtally
+## Newest: Wardtally
+
+<a href="https://wardtally.vercel.app"><img src="assets/wardtally.jpg" alt="The Wardtally first page: From the front desk to the pharmacy. Three clinic staff stand in front of a clinic building." width="100%"></a>
+
+A hospital system for private clinics in Malawi. One patient record follows the visit through the front desk, vital signs, clinician, laboratory, pharmacy and cashier. It is a preview today, running on an invented hospital, and is not yet for real patients. The people in the picture are computer-generated.
+
+**[See it and try the sample hospital](https://wardtally.vercel.app)**
+
+## Formtally
 
 <a href="https://formtally.vercel.app"><img src="assets/formtally.jpg" alt="The Formtally first page: The whole school, in one place. Three students in green blazers stand before a brick campus with a school crest." width="100%"></a>
 

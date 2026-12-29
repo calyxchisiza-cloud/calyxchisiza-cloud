@@ -2,9 +2,17 @@
 
 I build software for real problems, many of them here in Malawi: keeping mobile money safe, finding a past paper, running a business, or getting music out. I work on all of it, from the screen in your hand to the server behind it.
 
-[Email me](mailto:calyxchisiza@gmail.com) · [Wardtally](https://wardtally.vercel.app) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
+[Email me](mailto:calyxchisiza@gmail.com) · [Duewright](https://duewright.vercel.app) · [Wardtally](https://wardtally.vercel.app) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
 
-## Newest: Wardtally
+## Newest: Duewright
+
+<a href="https://duewright.vercel.app"><img src="assets/duewright.jpg" alt="The Duewright first page: From the price to the payment. A white quote with a pink receipt on top of it." width="100%"></a>
+
+Quotes, invoices and receipts for businesses in Malawi. The customer accepts a quote from a link, the quote becomes the invoice, and each payment makes its receipt. It keeps working when the internet doesn't. It is still being tested.
+
+**[See it and try the sample business](https://duewright.vercel.app)**
+
+## Wardtally
 
 <a href="https://wardtally.vercel.app"><img src="assets/wardtally.jpg" alt="The Wardtally first page: From the front desk to the pharmacy. Three clinic staff stand in front of a clinic building." width="100%"></a>
 
@@ -16,7 +24,7 @@ A hospital system for private clinics in Malawi. One patient record follows the 
 
 <a href="https://formtally.vercel.app"><img src="assets/formtally.jpg" alt="The Formtally first page: The whole school, in one place. Three students in green blazers stand before a brick campus with a school crest." width="100%"></a>
 
-A school system for private secondary schools in Malawi. It brings fees, registers, marks and report cards together, and each person sees only what their job needs. It is a preview today, running on a sample school. The people in the picture are computer-generated.
+A school system for private secondary schools in Malawi. It brings fees, registers, marks and report cards together, and each person sees only what their job needs. Schools can open an account and keep permanent records, and it is still being tested. The people in the picture are computer-generated.
 
 **[See it and try the sample school](https://formtally.vercel.app)**
 

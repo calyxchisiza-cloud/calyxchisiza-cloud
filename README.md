@@ -4,7 +4,15 @@ I build software for real problems, many of them here in Malawi: keeping mobile 
 
 [Email me](mailto:calyxchisiza@gmail.com) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
 
-## Newest: ShopFactorium
+## Newest: Formtally
+
+<img src="assets/formtally.jpg" alt="The Formtally first page: The whole school, in one place. Three students in green blazers stand before a brick campus with a school crest." width="100%">
+
+A school system for private secondary schools in Malawi. It brings fees, registers, marks and report cards together, and each person sees only what their job needs. It is a preview today, running on a sample school. The people in the picture are computer-generated.
+
+**[Read about it](https://data-factory-tech-hub.vercel.app/projects/formtally)**
+
+## ShopFactorium
 
 <a href="https://shopfactorium.vercel.app"><img src="assets/shopfactorium.jpg" alt="The ShopFactorium website: Your whole shop, in one phone." width="100%"></a>
 

@@ -40,7 +40,7 @@ Quotes, invoices and receipts for businesses in Malawi. The customer accepts a q
 
 <a href="https://wardtally.vercel.app"><img src="assets/wardtally.jpg" alt="The Wardtally first page: From the front desk to the pharmacy. Three clinic staff stand in front of a clinic building." width="100%"></a>
 
-A hospital system for private clinics in Malawi. One patient record follows the visit through the front desk, vital signs, clinician, laboratory, pharmacy and cashier. It is a preview today, running on an invented hospital, and is not yet for real patients. The people in the picture are computer-generated.
+A hospital system for private clinics in Malawi. One patient record follows the visit through the front desk, vital signs, clinician, laboratory, pharmacy and cashier. It is a test version today: accounts and online records work, but it is for made-up patients only until a clinician has checked it. The people in the picture are computer-generated.
 
 **[See it and try the sample hospital](https://wardtally.vercel.app)**
 

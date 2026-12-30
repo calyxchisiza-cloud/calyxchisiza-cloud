@@ -2,9 +2,17 @@
 
 I build software for real problems, many of them here in Malawi: keeping mobile money safe, finding a past paper, running a business, or getting music out. I work on all of it, from the screen in your hand to the server behind it.
 
-[Email me](mailto:calyxchisiza@gmail.com) · [Duewright](https://duewright.vercel.app) · [Wardtally](https://wardtally.vercel.app) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
+[Email me](mailto:calyxchisiza@gmail.com) · [Latchbook](https://latchbook.vercel.app) · [Duewright](https://duewright.vercel.app) · [Wardtally](https://wardtally.vercel.app) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
 
-## Newest: Duewright
+## Newest: Latchbook
+
+<a href="https://latchbook.vercel.app"><img src="assets/latchbook.jpg" alt="The Latchbook first page: Every room, every night, in one book. A key hangs in the lock of an open green door." width="100%"></a>
+
+Bookings, rooms and bills for lodges and guest houses in Malawi. The key rack shows who is in, who is coming and what needs cleaning. A room can't be booked twice, and guests can ask for one from the lodge's own page. It keeps working when the internet doesn't. It is still being tested.
+
+**[See it and try the sample lodge](https://latchbook.vercel.app)**
+
+## Duewright
 
 <a href="https://duewright.vercel.app"><img src="assets/duewright.jpg" alt="The Duewright first page: From the price to the payment. A white quote with a pink receipt on top of it." width="100%"></a>
 

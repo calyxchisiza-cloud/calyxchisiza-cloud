@@ -2,9 +2,17 @@
 
 I build software for real problems, many of them here in Malawi: keeping mobile money safe, finding a past paper, running a business, or getting music out. I work on all of it, from the screen in your hand to the server behind it.
 
-[Email me](mailto:calyxchisiza@gmail.com) · [Latchbook](https://latchbook.vercel.app) · [Duewright](https://duewright.vercel.app) · [Wardtally](https://wardtally.vercel.app) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
+[Email me](mailto:calyxchisiza@gmail.com) · [Shelfscript](https://shelfscript.vercel.app) · [Latchbook](https://latchbook.vercel.app) · [Duewright](https://duewright.vercel.app) · [Wardtally](https://wardtally.vercel.app) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
 
-## Newest: Latchbook
+## Newest: Shelfscript
+
+<a href="https://shelfscript.vercel.app"><img src="assets/shelfscript.jpg" alt="The Shelfscript first page: Every box on your shelf, accounted for. Medicine boxes and brown bottles stand on white shelves." width="100%"></a>
+
+Stock, prescriptions, sales and the register for pharmacies in Malawi. The oldest box is sold first, expired boxes can't be sold, and prescription medicines wait for the pharmacist's check. It keeps working when the internet doesn't. It is still being tested, and a practising pharmacist has not checked it yet.
+
+**[See it and try the sample pharmacy](https://shelfscript.vercel.app)**
+
+## Latchbook
 
 <a href="https://latchbook.vercel.app"><img src="assets/latchbook.jpg" alt="The Latchbook first page: Every room, every night, in one book. A key hangs in the lock of an open green door." width="100%"></a>
 

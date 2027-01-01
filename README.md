@@ -2,9 +2,37 @@
 
 I build software for real problems, many of them here in Malawi: keeping mobile money safe, finding a past paper, running a business, or getting music out. I work on all of it, from the screen in your hand to the server behind it.
 
-[Email me](mailto:calyxchisiza@gmail.com) · [Gablehand](https://gablehand.vercel.app) · [Shelfscript](https://shelfscript.vercel.app) · [Latchbook](https://latchbook.vercel.app) · [Duewright](https://duewright.vercel.app) · [Wardtally](https://wardtally.vercel.app) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
+[Email me](mailto:calyxchisiza@gmail.com) · [Folioask](https://folioask.vercel.app) · [Proofmarker](https://proofmarker.vercel.app) · [Figurewell](https://figurewell.vercel.app) · [Gablehand](https://gablehand.vercel.app) · [Shelfscript](https://shelfscript.vercel.app) · [Latchbook](https://latchbook.vercel.app) · [Duewright](https://duewright.vercel.app) · [Wardtally](https://wardtally.vercel.app) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
 
-## Newest: Gablehand
+## Newest: three AI systems, tested in the open
+
+All three run on the website's own server, with free and open models. No outside AI company sees what people type or upload, and there is no account to make.
+
+### Folioask
+
+<a href="https://folioask.vercel.app"><img src="assets/folioask.jpg" alt="The Folioask first page: Ask the law a question. See the page it is on. A page of the Employment Act has one sentence marked." width="100%"></a>
+
+Answers questions about seven Malawian Acts in everyday words, and shows the printed page with the sentence marked. It never writes an answer of its own. On 74 new questions it found the right sentence and page for 46 of the 56 the Acts cover, gave a wrong sentence for 8, and said "I don't know" to all 18 they don't cover.
+
+**[Ask it something](https://folioask.vercel.app)**
+
+### Proofmarker
+
+<a href="https://proofmarker.vercel.app"><img src="assets/proofmarker.jpg" alt="The Proofmarker first page: Test an AI before people rely on it. A grid shows every value an invoice reader got right or wrong." width="100%"></a>
+
+Marks what an AI system says, shows what each change made better or worse, and tells you whether the new version is ready. My own systems are tested there, with every mistake on show.
+
+**[Open a real test](https://proofmarker.vercel.app/tests/folioask)**
+
+### Figurewell
+
+<a href="https://figurewell.vercel.app"><img src="assets/figurewell.jpg" alt="The Figurewell first page, with an invoice whose figures have been read and checked." width="100%"></a>
+
+Reads a supplier invoice from a photo or PDF, checks the sums, and asks a person when it isn't sure. It was tested on 60 computer-made invoices. It has not been measured on real paper yet.
+
+**[Try it on an invoice](https://figurewell.vercel.app)**
+
+## Gablehand
 
 <a href="https://gablehand.vercel.app"><img src="assets/gablehand.jpg" alt="The Gablehand first page: Every home, and who has paid. A brick house with a blue roof stands in front of a tree." width="100%"></a>
 

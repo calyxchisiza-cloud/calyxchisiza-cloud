@@ -2,7 +2,7 @@
 
 I build software for real problems, many of them here in Malawi: keeping mobile money safe, finding a past paper, running a business, or getting music out. I work on all of it, from the screen in your hand to the server behind it.
 
-[Email me](mailto:calyxchisiza@gmail.com) · [Folioask](https://folioask.vercel.app) · [Proofmarker](https://proofmarker.vercel.app) · [Figurewell](https://figurewell.vercel.app) · [Gablehand](https://gablehand.vercel.app) · [Shelfscript](https://shelfscript.vercel.app) · [Latchbook](https://latchbook.vercel.app) · [Duewright](https://duewright.vercel.app) · [Wardtally](https://wardtally.vercel.app) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)
+[Email me](mailto:calyxchisiza@gmail.com) · [Folioask](https://folioask.vercel.app) · [Proofmarker](https://proofmarker.vercel.app) · [Figurewell](https://figurewell.vercel.app) · [Gablehand](https://gablehand.vercel.app) · [Shelfscript](https://shelfscript.vercel.app) · [Latchbook](https://latchbook.vercel.app) · [Duewright](https://duewright.vercel.app) · [Wardtally](https://wardtally.vercel.app) · [Formtally](https://formtally.vercel.app) · [ShopFactorium](https://shopfactorium.vercel.app) · [Find Mabuku](https://findmabuku.online) · [Sauti](https://sauti-alpha.vercel.app) · [Data Factory Tech](https://data-factory-tech-hub.vercel.app)
 
 ## Newest: three AI systems, tested in the open
 
@@ -84,7 +84,7 @@ A school system for private secondary schools in Malawi. It brings fees, registe
 
 <a href="https://shopfactorium.vercel.app"><img src="assets/shopfactorium.jpg" alt="The ShopFactorium website: Your whole shop, in one phone." width="100%"></a>
 
-A shop system for any shop in Malawi, on a phone or a computer. It handles sales, stock, customer credit, expenses and receipts, and it keeps working when the internet doesn't. It is the first of a set of business systems from Data Factory Tech Hub, and it is still being tested.
+A shop system for any shop in Malawi, on a phone or a computer. It handles sales, stock, customer credit, expenses and receipts, and it keeps working when the internet doesn't. It is the first of a set of business systems from Data Factory Tech, and it is still being tested.
 
 **[See it and try the sample shop](https://shopfactorium.vercel.app)**
 
@@ -119,7 +119,7 @@ Warns mobile money users before a scam takes their money. It checks calls, links
 | **[Replycroft](https://replycroft.vercel.app)** | A shared WhatsApp inbox, contacts and sales for teams, built on the open-source [wacrm](https://github.com/ArnasDon/wacrm). [Code](https://github.com/calyxchisiza-cloud/Replycroft) |
 | **[Stead](https://github.com/calyxchisiza-cloud/stead)** | A property desk for units, leases, rent and repairs |
 | **[Chikopa Plans](https://chikopaplans.org)** | Building plans and construction in Malawi |
-| **[Data Factory Tech Hub](https://data-factory-tech-hub.vercel.app)** | The website of a technology company in Mzuzu. [Code](https://github.com/calyxchisiza-cloud/data-factory-tech-hub) |
+| **[Data Factory Tech](https://data-factory-tech-hub.vercel.app)** | The website of my registered technology business in Lilongwe. [Code](https://github.com/calyxchisiza-cloud/data-factory-tech-hub) |
 
 I have also built a school management system, payment routing for online stores, and a parcel complaints system. Their code is private.
 
